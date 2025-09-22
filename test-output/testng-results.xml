@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="1" total="4" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-18T07:44:12Z" name="Suite" finished-at="2025-09-18T07:44:49Z" duration-ms="36305">
+    <groups>
+    </groups>
+    <test started-at="2025-09-18T07:44:12Z" name="Test" finished-at="2025-09-18T07:44:49Z" duration-ms="36305">
+      <class name="swaglab_test.LoginTest">
+        <test-method is-config="true" signature="Launch()[pri:0, instance:swaglab_test.LoginTest@6d07a63d]" started-at="2025-09-18T07:44:12Z" name="Launch" finished-at="2025-09-18T07:44:20Z" duration-ms="7827" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Launch -->
+        <test-method signature="LockedOutUserTeset()[pri:0, instance:swaglab_test.LoginTest@6d07a63d]" started-at="2025-09-18T07:44:20Z" name="LockedOutUserTeset" finished-at="2025-09-18T07:44:21Z" duration-ms="854" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LockedOutUserTeset -->
+        <test-method is-config="true" signature="TearDown()[pri:0, instance:swaglab_test.LoginTest@6d07a63d]" started-at="2025-09-18T07:44:21Z" name="TearDown" finished-at="2025-09-18T07:44:26Z" duration-ms="5338" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TearDown -->
+        <test-method is-config="true" signature="Launch()[pri:0, instance:swaglab_test.LoginTest@6d07a63d]" started-at="2025-09-18T07:44:26Z" name="Launch" finished-at="2025-09-18T07:44:34Z" duration-ms="7226" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Launch -->
+        <test-method signature="LoginFailiureTest()[pri:0, instance:swaglab_test.LoginTest@6d07a63d]" started-at="2025-09-18T07:44:34Z" name="LoginFailiureTest" finished-at="2025-09-18T07:44:34Z" duration-ms="656" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginFailiureTest -->
+        <test-method is-config="true" signature="TearDown()[pri:0, instance:swaglab_test.LoginTest@6d07a63d]" started-at="2025-09-18T07:44:34Z" name="TearDown" finished-at="2025-09-18T07:44:40Z" duration-ms="5189" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TearDown -->
+      </class> <!-- swaglab_test.LoginTest -->
+      <class name="swaglab_test.ProductsTest">
+        <test-method is-config="true" signature="Launch()[pri:0, instance:swaglab_test.ProductsTest@571c5681]" started-at="2025-09-18T07:44:40Z" name="Launch" finished-at="2025-09-18T07:44:46Z" duration-ms="6270" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Launch -->
+        <test-method signature="AddToCartTest()[pri:0, instance:swaglab_test.ProductsTest@571c5681]" started-at="2025-09-18T07:44:46Z" name="AddToCartTest" finished-at="2025-09-18T07:44:47Z" duration-ms="1226" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AddToCartTest -->
+        <test-method is-config="true" signature="TearDown()[pri:0, instance:swaglab_test.ProductsTest@571c5681]" started-at="2025-09-18T07:44:47Z" name="TearDown" finished-at="2025-09-18T07:44:49Z" duration-ms="1656" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TearDown -->
+      </class> <!-- swaglab_test.ProductsTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
